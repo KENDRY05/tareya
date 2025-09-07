@@ -1,0 +1,5 @@
+1- explicar los 3 niveles
+global
+local
+ sistem
+2- subir proyecto a GitHub desde git
